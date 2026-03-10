@@ -1,0 +1,19 @@
+
+To sign in to the Firebase CLI:
+
+1. Take note of your session ID:
+
+   [1m4B00C[22m
+
+2. Visit the URL below on any device and follow the instructions to get your code:
+
+   https://auth.firebase.tools/login?code_challenge=dciuOxQPXvZjqweDdKb-NnVLAZVckV3rvOpSW_rNgao&session=4b00c61b-7c79-4803-9e4b-a09740e64ae8&attest=a-3_mMZu3D28Tw6XRGxoht3yIx9qs0zRStJurkmfcyY
+
+3. Paste or enter the authorization code below once you have it:
+
+[34m?[39m [1mEnter authorization code:[22m[29G[30G[2K[G[34m?[39m [1mEnter authorization code:[22m 4[30G[31G[2K[G[34m?[39m [1mEnter authorization code:[22m 4B[31G[32G[2K[G[34m?[39m [1mEnter authorization code:[22m 4B0[32G[33G[2K[G[34m?[39m [1mEnter authorization code:[22m 4B00[33G[34G[2K[G[34m?[39m [1mEnter authorization code:[22m 4B00C[34G[29G[2K[G[34m?[39m [1mEnter authorization code:[22m 4B00C[34G[2K[G[32m✔[39m [1mEnter authorization code:[22m [36m4B00C[39m[34G
+[?25hAuthentication Error: Your credentials are no longer valid. Please run [1mfirebase login --reauth[22m
+
+For CI servers and headless environments, generate a new token with [1mfirebase login:ci[22m
+
+[1m[31mError:[39m[22m Unable to authenticate using the provided code. Please try again.
